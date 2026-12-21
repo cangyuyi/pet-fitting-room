@@ -1,0 +1,144 @@
+{
+  "catalog": [
+    [
+      "蓝白手织",
+      "渐变蓝",
+      "毛衣平铺图",
+      "a turquoise, ice blue and navy striped knitted sleeveless pet sweater",
+      "vigcloth3",
+      "Dog_sweater_2.jpg",
+      "Sciencia58",
+      "CC0",
+      201
+    ],
+    [
+      "雪地夹克",
+      "宝蓝",
+      "犬只上身照",
+      "a royal blue dog jacket with navy binding and a small yellow paw motif",
+      "vigclou3",
+      "Dog_in_snow_jacket.jpg",
+      "Magda K",
+      "CC0",
+      221
+    ],
+    [
+      "橙色绗缝",
+      "柑橘橙",
+      "上身局部照",
+      "a quilted orange pet jacket with a gray fleece collar",
+      "vigcloth1",
+      "Dog_wearing_warm_cloth.jpg",
+      "Savexig63",
+      "CC0",
+      25
+    ],
+    [
+      "驼色高领",
+      "驼色",
+      "犬只上身照",
+      "a camel brown ribbed turtleneck pet jumper",
+      "vigclou4",
+      "Dachshundincoat.jpg",
+      "Trc09",
+      "公有领域",
+      32
+    ],
+    [
+      "莓果条纹",
+      "粉白",
+      "同款正反面",
+      "a pink and ivory striped knitted pet jumper shown from two sides",
+      "D6",
+      "Hundepulli_1.jpg",
+      "Sciencia58",
+      "CC BY-SA 4.0",
+      339
+    ],
+    [
+      "北欧提花",
+      "深蓝白",
+      "人衣实拍",
+      "a canine or feline adaptation of a navy blue pullover with an ivory jacquard yoke and two narrow red stripes",
+      "S163",
+      "Dale_of_Norway_sweater.jpg",
+      "Menswear Market",
+      "CC BY 2.0",
+      219
+    ]
+  ],
+  "runs": [
+    {
+      "name": "a01",
+      "video": "D46",
+      "ref": "vigcloth3",
+      "prompt": "Dress only the small long-haired terrier in the exact hand-knitted sleeveless dog jumper from the reference image. Follow the sequence of turquoise, ice blue, and dark navy bands and the ribbed circular neck. The small neck opening in the photo fits around the neck, and the two larger holes are for the front legs. Preserve the original dog, its face, ears, tail, shaggy fur and all legs as it moves. Keep the kitchen, floor and bowl unchanged.",
+      "headline": "长毛小犬 · 低头进食",
+      "outcome": "毛色误改",
+      "obs": "蓝白条带可见，但未覆盖的背毛变浅，腿孔被改成袖子。可试试「保留毛色」对比后处理。",
+      "other": "b01",
+      "i": 0,
+      "refid": 6
+    },
+    {
+      "name": "a02",
+      "video": "D27",
+      "ref": "vigclou3",
+      "prompt": "Put the blue outdoor dog jacket from the reference image on the Shiba Inu in this video. Copy just the garment: royal blue fabric, dark navy binding, front leg openings, and a small golden paw motif. Keep the original Shiba Inu head, red and cream fur, ears, tail and walking movement. Do not import the other dog, leash, snow or scenery from the image. Preserve the original hallway.",
+      "headline": "柴犬 · 正面走近",
+      "outcome": "轮廓可辨",
+      "obs": "蓝色夹克随动作变化。爪印的位置、领边和前胸比例与实物仍有差异。",
+      "other": "",
+      "i": 1,
+      "refid": 7
+    },
+    {
+      "name": "a03",
+      "video": "C75",
+      "ref": "vigcloth1",
+      "prompt": "Dress the black cat in the bright orange quilted pet jacket with a grey fleecy hood resting at its neck as seen in the reference image. Apply the jacket only to the cat, matching the fabric and trim. Keep the original black fur, eyes, face, ears and tail. The clothing moves naturally with the body. Keep the grass and camera motion unchanged.",
+      "headline": "黑猫 · 侧身回头",
+      "outcome": "主色可辨",
+      "obs": "橙色和灰色领口可辨。参考照只展示局部，背部纹路和袖长为模型补全。",
+      "other": "",
+      "i": 2,
+      "refid": 8
+    },
+    {
+      "name": "a04",
+      "video": "C67",
+      "ref": "vigclou4",
+      "prompt": "Dress only the white kitten in the camel brown knitted dog sweater shown in the reference image, adjusted for a cat. The short soft sweater covers the chest and torso with a folded ribbed turtleneck. Keep the original white kitten and the grooming motion with the front paw passing over the fabric. Preserve the bamboo mat.",
+      "headline": "白猫 · 侧卧理毛",
+      "outcome": "明显错位",
+      "obs": "失败。原片里前腿遮住胸腹，衣服出现在了腿部和地面。应换侧身站立的视频。",
+      "other": "b02",
+      "i": 3,
+      "refid": 9
+    },
+    {
+      "name": "b01",
+      "video": "D46",
+      "ref": "vigcloth3",
+      "prompt": "Keep the same long-haired dark gray dog, with its natural dark shaggy coat visible on its hindquarters, shoulders and legs. Add a full back-length, sleeveless hand-knit vest, following the reference image. The turquoise band is the hem near the tail. The narrow navy rib is at the neck. Keep both front legs furry and uncovered. Only the torso fabric changes as the dog lowers its head. Keep the dog's silhouette, the head and every exposed hair the same. Preserve the bowl, floor and room.",
+      "headline": "长毛小犬 · 复测",
+      "outcome": "局部改善",
+      "obs": "同款同片，明确要求保留灰黑背毛、露出腿孔。毛色改善，但部分条带消失。",
+      "other": "a01",
+      "i": 4,
+      "refid": 6
+    },
+    {
+      "name": "b02",
+      "video": "C67",
+      "ref": "vigclou4",
+      "prompt": "The white kitten is lying curled on its side, seen from above. Add the fitted camel knit sweater from the reference image to the kitten's UPPER BODY, covering the large round white back and rib cage in the upper right of the first frame. Its head, tail and four white legs stay outside the sweater. Its front paws should pass over and naturally occlude the fabric as it grooms. Keep the original kitten, its motion and the bamboo mat unchanged. Do not add an animal.",
+      "headline": "白猫 · 复测",
+      "outcome": "身份漂移",
+      "obs": "失败。限定了背部位置仍重绘了猫的脸和毛色，不能作为选款依据。",
+      "other": "a04",
+      "i": 5,
+      "refid": 9
+    }
+  ]
+}

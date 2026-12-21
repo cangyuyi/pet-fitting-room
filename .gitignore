@@ -1,0 +1,26 @@
+# 本地构建和 Mac 识别组件
+/三维试穿.html
+/AI宠物试衣镜.html
+/.check/
+/dist/
+/assets/r.json
+/assets/weights.json
+
+# 测试输出和开发环境
+/run/
+*.log
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.qa-env/
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pem
+*.zip
+.DS_Store
+.vscode/
+.idea/

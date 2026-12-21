@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.glb binary
+*.tflite binary
+*.wasm binary
+*.mp4 binary
+*.jpg binary
+*.png binary
+*.csv -text
+assets/weights/** binary
+assets/atelier/** linguist-vendored
+assets/mirror/mp/** linguist-vendored
+assets/mirror/mp4/** linguist-vendored
+assets/tf.min.js linguist-vendored
+assets/vendor.js linguist-vendored

@@ -1,0 +1,40 @@
+name: Offline package
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: 离线构建与样片检查
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: 构建两份网页并验证体验包
+        run: python3 -I package_release.py
+      - name: 对照实测清单检查样片与帧数
+        run: |
+          python3 -I - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("assets/atelier")
+          trials = json.loads((root / "trials.json").read_text(encoding="utf-8"))
+          clips = [t["name"].split("-", 1)[0] for t in trials]
+          assert len(clips) == len(set(clips)) == 6, clips
+          assert sum(t["n"] for t in trials) == 244
+          html = Path("AI宠物试衣镜.html").read_text(encoding="utf-8")
+          for clip in clips:
+              path = root / "review" / clip / "pair.mp4"
+              assert path.stat().st_size > 0, path
+              assert f'id="{clip}Video"' in html, clip
+          print("6 组对照样片均已嵌入，清单合计 244 个配对帧。")
+          PY
